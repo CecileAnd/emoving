@@ -1,0 +1,145 @@
+.custom-slider {
+  position: relative;
+  width: 100vw;
+  overflow: hidden;
+
+  .swiper-wrapper {
+    width: 100vw;
+  }
+
+  .swiper-slide {
+    position: relative;
+    width: 100vw;
+
+    img {
+      width: 100vw;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .slide-caption {
+      position: absolute;
+      top: 50%;
+      left: 5%;
+      transform: translateY(-50%);
+      background-color: rgba(255, 255, 255, 0.05); // presque transparent
+      color: #fff;
+      max-width: 700px;
+      padding: 2rem 0;
+      text-align: left;
+
+      h2 {
+        margin: 0 0 1.5rem;
+        font-size: 4rem;
+        font-weight: 800;
+        letter-spacing: 2px;
+        line-height: 1.1;
+      }
+
+      p {
+        margin: 0 0 2rem;
+        font-size: 1.25rem;
+        font-weight: 300;
+        line-height: 1.5;
+        max-width: 90%;
+      }
+
+      a.button {
+        display: inline-block;
+        padding: 0.9rem 2rem;
+        background-color: #fff;
+        color: #000;
+        font-size: 0.9rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-decoration: none;
+        border: none;
+        border-radius: 0;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background-color: #000;
+          color: #fff;
+        }
+      }
+    }
+  }
+
+  // Navigation buttons
+  .swiper-button-prev,
+  .swiper-button-next {
+    color: #fff;
+    width: 48px;
+    height: 48px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 50%;
+    z-index: 10;
+    transition: background-color 0.3s ease;
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.8);
+    }
+
+    &::after {
+      font-size: 1.5rem;
+    }
+  }
+
+  // Pagination
+  .swiper-pagination {
+    bottom: 20px;
+
+    .swiper-pagination-bullet {
+      background: #fff;
+      opacity: 0.6;
+
+      &-active {
+        background: #f00;
+        opacity: 1;
+      }
+    }
+  }
+}
+
+.custom-slider {
+  .swiper-slide {
+    position: relative;
+
+    .slide-caption {
+      position: absolute;
+      top: 50%;
+      left: 5%;
+      transform: translateY(-50%);
+      background: none; // ou un fond semi-transparent si tu veux
+      color: white;
+      max-width: 500px;
+
+      h2 {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 0.5rem;
+      }
+
+      p {
+        font-size: 1.25rem;
+        margin-bottom: 1.5rem;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: #22c55e; // vert vif (tu peux ajuster)
+        color: #fff;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.5rem;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background-color 0.3s ease;
+
+        &:hover {
+          background-color: #15803d;
+        }
+      }
+    }
+  }
+}

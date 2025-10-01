@@ -1,0 +1,24 @@
+{
+  "key": "group_magasins",
+  "title": "Magasins",
+  "fields": [
+    { "key": "field_adresse", "label": "Adresse", "name": "adresse", "type": "text" },
+    { "key": "field_latitude", "label": "Latitude", "name": "latitude", "type": "text" },
+    { "key": "field_longitude", "label": "Longitude", "name": "longitude", "type": "text" },
+    { "key": "field_telephone", "label": "Téléphone", "name": "telephone", "type": "text" },
+    { "key": "field_horaires", "label": "Horaires", "name": "horaires", "type": "textarea" },
+    { "key": "field_status_ouverture", "label": "Statut d'ouverture", "name": "status_ouverture", "type": "select",
+      "choices": { "Ouvert": "Ouvert", "Fermé": "Fermé" }
+    }
+  ],
+  "location": [
+    [{
+      "param": "post_type",
+      "operator": "==",
+      "value": "magasin"
+    }]
+  ],
+  "position": "normal",
+  "style": "default",
+  "active": true
+}

@@ -1,0 +1,95 @@
+/* ------------------------
+   HEADER
+------------------------ */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  flex: 0 0 auto;
+
+  img {
+    height: 50px;
+  }
+}
+
+/* Navigation + panier regroupés */
+.nav-and-cart {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.main-navigation {
+  flex: 0 1 auto;
+
+  .ul-header-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+      margin: 0 15px;
+
+      a {
+        color: #000;
+        font-weight: 500;
+        transition: color 0.3s;
+
+        &:hover {
+          color: #ff6600;
+        }
+      }
+    }
+  }
+}
+
+/* Panier */
+.header-cart {
+  position: relative;
+
+  .cart-icon {
+    img {
+      width: 24px;
+      height: auto;
+      display: block;
+    }
+  }
+
+  .cart-count {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: #e60023;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 50%;
+    padding: 2px 6px;
+    line-height: 1;
+  }
+}
+
+/* ------------------------
+   RESPONSIVE
+------------------------ */
+@media (max-width: 768px) {
+  .nav-and-cart {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .main-navigation .ul-header-menu {
+    flex-direction: column;
+    align-items: center;
+
+    li {
+      margin: 10px 0;
+    }
+  }
+}

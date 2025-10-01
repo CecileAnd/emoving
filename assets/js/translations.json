@@ -1,0 +1,12 @@
+{
+  "fr": {
+    "help_question": "Comment pouvons-nous vous aider ?",
+    "track_order": "Comment suivre ma commande ?",
+    "cancel_order": "Comment annuler ma commande ?"
+  },
+  "en": {
+    "help_question": "How can we help you?",
+    "track_order": "How can I track my order?",
+    "cancel_order": "How can I cancel my order?"
+  }
+}

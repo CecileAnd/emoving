@@ -1,0 +1,94 @@
+.custom-slider {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  .swiper-slide {
+    position: relative;
+    text-align: center;
+
+    img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .slide-caption {
+      position: absolute;
+      bottom: 10%;
+      left: 5%;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: #fff;
+      padding: 1rem 1.5rem;
+      border-radius: 0.5rem;
+      max-width: 90%;
+      text-align: left;
+
+      h2 {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: bold;
+      }
+
+      p {
+        margin: 0.5rem 0 0;
+        font-size: 1rem;
+      }
+    }
+  }
+
+  // Flèches
+.swiper-button-prev,
+.swiper-button-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  color: #fff;
+  cursor: pointer;
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+
+  &::after {
+    font-size: 1.5rem;
+  }
+
+  &:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+  }
+}
+
+.swiper-button-prev {
+  left: 10px;
+}
+
+.swiper-button-next {
+  right: 10px;
+}
+
+
+  // Pagination
+  .swiper-pagination {
+    bottom: 10px;
+
+    .swiper-pagination-bullet {
+      background: #fff;
+      opacity: 0.7;
+      transition: opacity 0.3s ease;
+
+      &-active {
+        opacity: 1;
+        background: #f00; // tu peux personnaliser cette couleur
+      }
+    }
+  }
+}

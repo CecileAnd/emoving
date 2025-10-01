@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+  .store-container {
+    flex-direction: column;
+
+    .store-list,
+    .map {
+      width: 100%;
+    }
+
+    .overlay-content {
+      width: 90%;
+    }
+  }
+}

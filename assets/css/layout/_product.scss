@@ -1,0 +1,39 @@
+.product-single {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+
+  .product-gallery {
+    flex: 1 1 50%;
+  }
+
+  .product-summary {
+    flex: 1 1 40%;
+    background: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 1rem;
+
+    .product-title {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .product-price {
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: #048b9a;
+    }
+
+    .electric-bike-info {
+      margin-top: 1rem;
+      padding: 1rem;
+      background: #e0f7fa;
+      border-left: 5px solid #048b9a;
+
+      p {
+        margin: 0.5rem 0;
+      }
+    }
+  }
+}
